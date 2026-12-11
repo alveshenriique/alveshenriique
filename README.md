@@ -18,7 +18,7 @@ Construo produtos de ponta a ponta, do banco de dados à interface, e coloco em 
 
 Criei e mantenho o [Lawfy](https://lawfy.app.br), SaaS de gestão para escritórios de advocacia usado por clientes reais.
 
-Sou formando em Ciência da Computação pela UFV, com conclusão em dezembro de 2026. Passei por iniciação científica no UFV Virtual Labs, automação de processos no Grupo Agro e pesquisa em processamento de linguagem natural, com artigo [publicado no WebMedia 2026](https://sol.sbc.org.br/index.php/webmedia/article/view/46080).
+Sou formando em Ciência da Computação pela UFV. Passei por iniciação científica no UFV Virtual Labs, automação de processos no Grupo Agro e pesquisa em processamento de linguagem natural, com artigo [publicado no WebMedia 2026](https://sol.sbc.org.br/index.php/webmedia/article/view/46080).
 
 ## Lawfy
 
