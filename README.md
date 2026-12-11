@@ -1,7 +1,7 @@
 <h1 align="center">Henrique Alves</h1>
 
 <p align="center"><b>Desenvolvedor Full Stack</b><br/>Node.js e Java no backend · React no frontend · PostgreSQL</p>
-<p align="center">Ciência da Computação @UFV ·Minas Gerais, Brasil </p>
+<p align="center">Ciência da Computação @UFV · Minas Gerais, Brasil </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alveshenriique/">LinkedIn</a> ·
