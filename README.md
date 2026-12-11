@@ -88,7 +88,6 @@ Desenvolvo e mantenho o [Lawfy](https://lawfy.app.br), SaaS de gestão para escr
   <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="36" alt="n8n"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="VS Code"/>
-  <img src="https://cdn.simpleicons.org/claude/D97757" height="36" alt="Claude Code"/>
 </p>
 
 **Testes e qualidade**
