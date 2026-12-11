@@ -1,28 +1,51 @@
 <h1 align="center">Henrique Alves</h1>
 
-<p align="center"><b>Desenvolvedor Full Stack</b> · Node.js · TypeScript · React · PostgreSQL</p>
-<p align="center">Ciência da Computação @UFV · Pará de Minas, MG</p>
+<p align="center"><b>Desenvolvedor Full Stack</b><br/>Node.js e Java no backend · React no frontend · PostgreSQL</p>
+<p align="center">Ciência da Computação na UFV · Pará de Minas, MG</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alveshenriique/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:henrique.a.campos@ufv.br"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://lawfy.app.br"><img src="https://img.shields.io/badge/Lawfy-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Lawfy"/></a>
-  <a href="https://atlasdalavoura.com.br"><img src="https://img.shields.io/badge/Atlas_da_Lavoura-895819?style=flat-square&logo=googlechrome&logoColor=white" alt="Atlas da Lavoura"/></a>
+  <a href="https://www.linkedin.com/in/alveshenriique/">LinkedIn</a> ·
+  <a href="mailto:henrique.a.campos@ufv.br">E-mail</a> ·
+  <a href="https://lawfy.app.br">Lawfy</a> ·
+  <a href="https://atlasdalavoura.com.br">Atlas da Lavoura</a>
 </p>
 
 ---
 
 ## Sobre
 
-Desenvolvo e mantenho o [Lawfy](https://lawfy.app.br), SaaS de gestão para escritórios de advocacia em produção com clientes reais, do banco de dados ao frontend. Também construí e publiquei o [Atlas da Lavoura](https://atlasdalavoura.com.br), produto de dados de ponta a ponta sobre a produção agrícola brasileira, da coleta de dados públicos ao site. Sou formando em Ciência da Computação pela UFV, com conclusão em dezembro de 2026. Atuei em iniciação científica no UFV Virtual Labs com React, TypeScript e NestJS, em automação de processos com n8n e SQL no Grupo Agro, e em pesquisa de processamento de linguagem natural, com artigo [publicado no WebMedia 2026](https://sol.sbc.org.br/index.php/webmedia/article/view/46080).
+Construo produtos de ponta a ponta, do banco de dados à interface, e coloco em produção.
 
-## Projetos
+Criei e mantenho o [Lawfy](https://lawfy.app.br), SaaS de gestão para escritórios de advocacia usado por clientes reais.
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **[Lawfy](https://lawfy.app.br)** | SaaS de gestão para escritórios de advocacia, em produção. Autenticação JWT, permissões granulares, RLS no banco e integração OAuth 2.0 com o Google Calendar. | Node.js, Express, TypeScript, React, PostgreSQL, Supabase |
-| **[Atlas da Lavoura](https://atlasdalavoura.com.br)** | Produto de dados sobre a produção agrícola brasileira: 94 milhões de registros de clima diário cruzados com a produção municipal do IBGE desde 1974, modelo dimensional em dbt com mais de 180 testes de dados e validação contra os totais oficiais, e site com mapa interativo dos 5.571 municípios. [Código](https://github.com/alveshenriique/atlas-da-lavoura) · [Documentação dos modelos](https://docs.atlasdalavoura.com.br) | Python, dbt, PostgreSQL, BigQuery, TypeScript, React, Astro, D3, Cloudflare |
-| **[Estudo NLP multiplataforma](https://sol.sbc.org.br/index.php/webmedia/article/view/46080)** | Artigo no WebMedia 2026: cerca de 33 mil comentários de YouTube, TikTok e Instagram, com análise de sentimento em português e modelagem de tópicos. | Python, BERTopic, pysentimiento |
+Sou formando em Ciência da Computação pela UFV, com conclusão em dezembro de 2026. Passei por iniciação científica no UFV Virtual Labs, automação de processos no Grupo Agro e pesquisa em processamento de linguagem natural, com artigo [publicado no WebMedia 2026](https://sol.sbc.org.br/index.php/webmedia/article/view/46080).
+
+## Lawfy
+
+**SaaS de gestão para escritórios de advocacia, em produção com clientes pagantes.** · [lawfy.app.br](https://lawfy.app.br)
+
+O escritório que usa o Lawfy controlava processos, clientes e finanças em planilhas. Com o sistema, os prazos deixaram de se perder e o financeiro passou a ser acompanhado em um só lugar.
+
+- Isolamento de dados entre usuários com políticas RLS encadeadas no PostgreSQL
+- Sistema de permissões granulares e autenticação JWT
+- Integração OAuth 2.0 com o Google Calendar, com gestão do ciclo de vida dos tokens
+- Módulos de clientes, processos e financeiro
+
+`Node.js` `Express` `TypeScript` `React` `PostgreSQL` `Supabase` `Railway` `Vercel`
+
+## Outros projetos
+
+**[Atlas da Lavoura](https://atlasdalavoura.com.br)**<br/>
+Produto de dados sobre a produção agrícola brasileira: 94 milhões de registros de clima diário cruzados com a produção municipal do IBGE desde 1974, modelo dimensional em dbt com mais de 180 testes de dados e mapa interativo dos 5.571 municípios. [Código](https://github.com/alveshenriique/atlas-da-lavoura) · [Documentação dos modelos](https://docs.atlasdalavoura.com.br)<br/>
+`Python` `dbt` `BigQuery` `PostgreSQL` `Astro` `D3`
+
+**[Estudo NLP multiplataforma](https://sol.sbc.org.br/index.php/webmedia/article/view/46080)**<br/>
+Artigo no WebMedia 2026 com cerca de 33 mil comentários de YouTube, TikTok e Instagram, análise de sentimento em português e modelagem de tópicos.<br/>
+`Python` `BERTopic` `pysentimiento`
+
+**[Monitor de Prazos](https://github.com/alveshenriique/monitor-de-prazos)**<br/>
+Backend orientado a eventos que calcula prazos processuais em dias úteis e avisa o advogado em tempo real. Arquitetura hexagonal verificada por ArchUnit, outbox transacional com Kafka, consumidores idempotentes e mais de 400 testes com infraestrutura real via Testcontainers.<br/>
+`Java` `Spring Boot` `Apache Kafka` `PostgreSQL` `React`
 
 ## Tecnologias
 
